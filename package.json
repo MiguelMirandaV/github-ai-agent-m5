@@ -1,0 +1,16 @@
+{
+  "name": "github-ai-agent-m5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor MCP local para operaciones de GitHub desde Codex",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch --env-file-if-exists=.env src/utils/server.ts",
+    "test": "vitest run"
+  }
+}
